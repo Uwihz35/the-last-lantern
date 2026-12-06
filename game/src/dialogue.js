@@ -1,0 +1,42 @@
+// Every line Lina says or thinks. The writing is the game's voice: plain,
+// a little salt-worn, never more than a breath long, so it fits one bar.
+export const LINES = {
+  intro: 'The storm took the light last night. Three ships are due before dawn.',
+  stoneTake: 'A brass key under the loose stone. Someone hid it here on purpose.',
+  stoneEmpty: 'Only the loose stone, and the ants underneath.',
+  cottageLocked: 'Locked. The key must be somewhere along this path.',
+  cottageUnlock: 'The key turns with a sigh. The workshop smells of oil and old storms.',
+  cottageEnter: 'Inside: the workbench, the drawer, the stairs to the lamp.',
+  lampDoor: 'The lamp room waits at the top of the tower.',
+  signpost: '“CLIFF LIGHT — keepers only.” The paint is older than I am.',
+  gulls: 'Gulls, circling the dark tower. Even they know the light is out.',
+  drawerLocked: 'Locked tight. The same brass key should fit it.',
+  drawerOpen: 'Oil can, full and heavy. And a fresh wick, coiled like a promise.',
+  drawerEmpty: 'Empty now, except for a little sawdust and a smell of kerosene.',
+  shelfTake: 'A lens cloth, soft and clean. The lens upstairs is anything but.',
+  shelfEmpty: 'Jars of spare glass and a broken compass. Nothing I need.',
+  matchesTake: 'Matches, dry as bone. One spark is all a lamp asks for.',
+  matchesEmpty: 'The matchbox rattles, empty.',
+  stairsUp: 'Up the winding stair, where the great lens sleeps.',
+  stairsDown: 'Back down to the workshop, past the smell of oil.',
+  doorOut: 'Out to the cliff path. The sea is loud tonight.',
+  lensDirty: 'The lens is smeared with salt and soot. No light could pass through this.',
+  lensClean: 'I polish until the glass sings. Now the sea can see us again.',
+  lensDone: 'The lens gleams. It throws my face back at me, twice over.',
+  tankEmpty: 'The tank is dry as a bone. The lamp has nothing to burn.',
+  tankFill: 'Oil glugs into the tank, dark and gold. Full, and ready.',
+  tankFull: 'Full to the brim. It smells like a lit room already.',
+  lampDirty: 'No use lighting a dirty lamp. The lens comes first.',
+  lampNoOil: 'The wick is dry. The lamp needs oil before it needs a flame.',
+  lampNoMatch: 'Oil, clean glass — everything but a spark. I need the matches.',
+  lampLit: 'The wick catches. The lens wakes, and the whole sea turns to gold.',
+  wrongItem: 'That does not belong here.',
+  nothingHere: 'Nothing more to do here.',
+};
+
+// Lina's idle thoughts, one per scene, shown when the player lingers.
+export const IDLE = {
+  cliff: 'The tower stands dark against the dusk. It has never looked so tall.',
+  workshop: 'Every tool has its place. So does every keeper.',
+  lamp: 'The great lens waits. It has waited all night.',
+};
